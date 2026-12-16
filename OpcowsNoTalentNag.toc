@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Opcow's No Talent Nag
+## Notes: Hides the "You have unspent Talent points" bubble.
+## Author: Opcow
+## Version: 0.1.0
+
+OpcowsNoTalentNag.lua

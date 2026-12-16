@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#2a2340"/>
+      <stop offset="0.6" stop-color="#18132a"/>
+      <stop offset="1" stop-color="#0b0914"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3b0"/>
+      <stop offset="0.35" stop-color="#e2b048"/>
+      <stop offset="0.7" stop-color="#a8761c"/>
+      <stop offset="1" stop-color="#f0cf6a"/>
+    </linearGradient>
+    <linearGradient id="bubble" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1c1c"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6a5a"/>
+      <stop offset="1" stop-color="#a3140c"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+
+  <!-- background tile -->
+  <rect x="8" y="8" width="496" height="496" rx="64" fill="url(#bg)"/>
+  <rect x="8" y="8" width="496" height="496" rx="64" fill="none" stroke="url(#gold)" stroke-width="10"/>
+
+  <!-- the nag bubble: yellow-bordered box with a pointer -->
+  <rect x="84" y="130" width="344" height="180" rx="18" fill="#ffd23f" opacity="0.25" filter="url(#blur)"/>
+  <path d="M100,130 H412 A16,16 0 0 1 428,146 V294 A16,16 0 0 1 412,310 H290 L256,350 L222,310 H100
+           A16,16 0 0 1 84,294 V146 A16,16 0 0 1 100,130 Z"
+        fill="url(#bubble)" stroke="#f2c230" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- talent star inside -->
+  <path d="M256,160 L274,206 L322,208 L284,238 L298,284 L256,257 L214,284 L228,238 L190,208 L238,206 Z"
+        fill="url(#gold)" stroke="#6e4a10" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- no sign over it -->
+  <g fill="none" stroke="url(#red)" stroke-linecap="round">
+    <circle cx="256" cy="240" r="168" stroke-width="30"/>
+    <path d="M137,121 L375,359" stroke-width="30"/>
+  </g>
+
+  <!-- micro bar buttons along the bottom -->
+  <g stroke="url(#gold)" stroke-width="5" fill="#1a1626">
+    <rect x="96" y="420" width="56" height="56" rx="8"/>
+    <rect x="166" y="420" width="56" height="56" rx="8"/>
+    <rect x="236" y="420" width="56" height="56" rx="8"/>
+    <rect x="306" y="420" width="56" height="56" rx="8"/>
+    <rect x="376" y="420" width="56" height="56" rx="8" opacity="0.6"/>
+  </g>
+</svg>
